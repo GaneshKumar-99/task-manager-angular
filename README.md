@@ -41,5 +41,8 @@ npm install
 ### 4️⃣ Run the application
 ng serve
 
+## 🌐 Live Demo
+👉 https://ganeshkumar-99.github.io/task-manager-angular/
+
 ### 5️⃣ Open in browser
 http://localhost:4200
